@@ -1,6 +1,6 @@
 # H-PromptPAR configuration
 # Replace placeholder values with the exact settings used in your implementation.
-
+theme: jekyll-theme-cayman
 experiment:
   name: hpromptpar_peta
   seed: 42
